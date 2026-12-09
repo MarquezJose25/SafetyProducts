@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo & Pedidos Online</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Iconos de FontAwesome para redes sociales y flechas -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Barra de navegación superior compacta -->
+    <header class="navbar">
+        <div class="nav-brand">Safety<span>Products</span></div>
+        <nav class="nav-links">
+            <button id="btn-home" class="nav-btn active">Home</button>
+            <button id="btn-about" class="nav-btn">About Us</button>
+        </nav>
+    </header>
+
+    <!-- PANTALLA 1: HOME (Carrusel, Formulario y Resumen de Carrito) -->
+    <main id="view-home" class="view-section active">
+        
+        <!-- Sección Carrusel de Productos -->
+        <section class="carousel-section">
+            <h2 class="section-title">Nuestros Productos</h2>
+            <div class="carousel-wrapper">
+                <button class="carousel-control prev" id="prev-btn" aria-label="Anterior">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                
+                <div class="carousel-track" id="product-carousel">
+                    <!-- Las tarjetas de productos se generan dinámicamente desde script.js -->
+                </div>
+
+                <button class="carousel-control next" id="next-btn" aria-label="Siguiente">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- Sección Formulario de Envío y Resumen del Pedido -->
+        <section class="checkout-container">
+            
+            <!-- Formulario de datos del cliente -->
+            <div class="form-box">
+                <h3>Datos de Entrega</h3>
+                <form id="customer-form">
+                    <div class="form-group">
+                        <label for="fullname">Nombre y Apellido *</label>
+                        <input type="text" id="fullname" required placeholder="Ej. Juan Pérez">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Teléfono Celular *</label>
+                        <input type="tel" id="phone" required placeholder="Ej. 0991234567">
+                    </div>
+
+                    <div class="address-grid">
+                        <div class="form-group">
+                            <label for="main-street">Calle Principal *</label>
+                            <input type="text" id="main-street" required placeholder="Av. Amazonas">
+                        </div>
+                        <div class="form-group">
+                            <label for="house-number">N° de Casa / Lote *</label>
+                            <input type="text" id="house-number" required placeholder="N45-12">
+                        </div>
+                        <div class="form-group">
+                            <label for="sec-street">Calle Secundaria *</label>
+                            <input type="text" id="sec-street" required placeholder="Pereira">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reference">Referencia de ubicación *</label>
+                        <textarea id="reference" rows="2" required placeholder="Ej. Casa color crema frente al parque, portón negro."></textarea>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Lista de compra generada y Total -->
+            <div class="cart-summary-box">
+                <h3>Resumen de tu Pedido</h3>
+                <div class="guide-badge">
+                    Próxima Guía N°: <strong id="display-guide-number">GUIA-0001</strong>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="cart-table">
+                        <thead>
+                            <tr>
+                                <th>Producto</th>
+                                <th>Cant.</th>
+                                <th>P. Unit.</th>
+                                <th>Subtotal</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody id="cart-items-body">
+                            <tr class="empty-cart-msg">
+                                <td colspan="5">Aún no has agregado productos al carrito.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="cart-total-row">
+                    <span>Total a Pagar:</span>
+                    <span id="cart-total-amount">$0.00</span>
+                </div>
+
+                <button type="button" id="confirm-order-btn" class="btn-confirm">
+                    <i class="fas fa-paper-plane"></i> Confirmar Pedido
+                </button>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- PANTALLA 2: ABOUT US -->
+    <section id="view-about" class="view-section">
+        <div class="about-container">
+            <div class="about-header">
+                <h2>Sobre Nosotros</h2>
+                <p>Comprometidos con la calidad, innovación y entrega directa hasta la puerta de tu hogar.</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>Nuestra Historia y Misión</h3>
+                    <p>Somos una empresa dedicada a ofrecer productos seleccionados bajo los más altos estándares de calidad. Nacimos con el propósito de simplificar tu experiencia de compra, combinando atención personalizada con logística ágil y segura.</p>
+                    <p>Cada pedido es procesado con trazabilidad única mediante nuestro sistema de guías automáticas, garantizando que recibas exactamente lo que solicitaste en el menor tiempo posible.</p>
+                    
+                    <div class="social-section">
+                        <h4>Conecta con nosotros en redes sociales</h4>
+                        <div class="social-buttons">
+                            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-btn fb">
+                                <i class="fab fa-facebook-f"></i> Facebook
+                            </a>
+                            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn ig">
+                                <i class="fab fa-instagram"></i> Instagram
+                            </a>
+                            <a href="https://wa.me/593999999999" target="_blank" rel="noopener noreferrer" class="social-btn wa">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </a>
+                            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="social-btn tt">
+                                <i class="fab fa-tiktok"></i> TikTok
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-gallery">
+                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=600&q=80" alt="Atención al cliente" class="about-img main-img">
+                    <div class="sub-images">
+                        <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=400&q=80" alt="Logística y envíos" class="about-img">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=400&q=80" alt="Nuestro equipo" class="about-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
