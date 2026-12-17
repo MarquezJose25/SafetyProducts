@@ -15,13 +15,35 @@
         <div class="nav-brand">Safety<span>Products</span></div>
         <nav class="nav-links">
             <button id="btn-home" class="nav-btn active">Home</button>
+            <button id="btn-catalog" class="nav-btn">Catálogo</button>
             <button id="btn-about" class="nav-btn">About Us</button>
         </nav>
     </header>
 
-
     <!-- PANTALLA 1: HOME (Carrusel, Formulario y Resumen de Carrito) -->
     <main id="view-home" class="view-section active">
+
+        <section class="company-intro">
+            <div class="company-intro-copy">
+                <p class="eyebrow">SAFETY PRODUCTS</p>
+                <h1>Compra confiable, entrega directa.</h1>
+                <p>Seleccionamos productos de calidad y coordinamos cada pedido con atención cercana, seguimiento y entrega en la puerta de tu hogar.</p>
+            </div>
+            <div class="company-facts" aria-label="Beneficios de compra">
+                <details class="company-fact">
+                    <summary><i class="fas fa-shield-alt" aria-hidden="true"></i><span>Compra segura</span><i class="fas fa-chevron-down fact-chevron" aria-hidden="true"></i></summary>
+                    <p class="company-fact-detail">Revisa los productos y el total de tu pedido antes de confirmarlo por WhatsApp.</p>
+                </details>
+                <details class="company-fact">
+                    <summary><i class="fas fa-truck" aria-hidden="true"></i><span>Entrega coordinada</span><i class="fas fa-chevron-down fact-chevron" aria-hidden="true"></i></summary>
+                    <p class="company-fact-detail">Coordinamos contigo la entrega en la dirección que indiques al realizar el pedido.</p>
+                </details>
+                <details class="company-fact">
+                    <summary><i class="fas fa-headset" aria-hidden="true"></i><span>Atención personalizada</span><i class="fas fa-chevron-down fact-chevron" aria-hidden="true"></i></summary>
+                    <p class="company-fact-detail">Puedes contactarnos por WhatsApp para resolver dudas sobre productos y pedidos.</p>
+                </details>
+            </div>
+        </section>
         
         <!-- Sección Carrusel de Productos -->
         <section class="carousel-section">
@@ -36,6 +58,32 @@
                 </div>
 
                 <button class="carousel-control next" id="next-btn" aria-label="Siguiente">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </section>
+
+        <section class="carousel-section">
+            <h2 class="section-title">Promociones</h2>
+            <div class="carousel-wrapper">
+                <button class="carousel-control prev" id="promotions-prev-btn" aria-label="Promociones anteriores">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="carousel-track" id="promotions-carousel"></div>
+                <button class="carousel-control next" id="promotions-next-btn" aria-label="Siguientes promociones">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </section>
+
+        <section class="carousel-section">
+            <h2 class="section-title">Lo más vendido</h2>
+            <div class="carousel-wrapper">
+                <button class="carousel-control prev" id="best-sellers-prev-btn" aria-label="Productos más vendidos anteriores">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="carousel-track" id="best-sellers-carousel"></div>
+                <button class="carousel-control next" id="best-sellers-next-btn" aria-label="Siguientes productos más vendidos">
                     <i class="fas fa-chevron-right"></i>
                 </button>
             </div>
@@ -83,9 +131,6 @@
             <!-- Lista de compra generada y Total -->
             <div class="cart-summary-box">
                 <h3>Resumen de tu Pedido</h3>
-                <div class="guide-badge">
-                    Próxima Guía N°: <strong id="display-guide-number">GUIA-0001</strong>
-                </div>
 
                 <div class="table-responsive">
                     <table class="cart-table">
@@ -132,6 +177,21 @@
 
         </section>
     </main>
+
+    <section id="view-catalog" class="view-section">
+        <div class="catalog-container">
+            <header class="catalog-header">
+                <p class="eyebrow">SAFETY PRODUCTS</p>
+                <h1>Catálogo</h1>
+
+            </header>
+            <div class="catalog-grid" id="catalog-grid"></div>
+        </div>
+    </section>
+
+    <section id="view-product" class="view-section">
+        <div class="product-detail-container" id="product-detail"></div>
+    </section>
 
     <!-- PANTALLA 2: ABOUT US -->
     <section id="view-about" class="view-section">
