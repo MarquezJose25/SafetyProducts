@@ -5,8 +5,8 @@
 const products = [
     {
         id: 1,
-        name: "Yeast Infection",
-        description: "Tratamiento oral para aliviar la irritación y el picor.",
+        name: "Producto A",
+        description: "Descripcion A",
         price: 19.99,
         promoPrice: 17.99,
         images: [
@@ -14,14 +14,15 @@ const products = [
             "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=700&q=85",
             "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=85",
             "https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?auto=format&fit=crop&w=700&q=85",
-            "https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=700&q=85"
+            "https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=700&q=85",
+            "https://www.magnific.com/es/psd-gratis/mockup-tubo-cosmetico-blanco-perfecto-cuidado-piel-o-presentacion-productos-belleza_409111441.htm#fromView=keyword&page=1&position=1&uuid=3b5f7d0f-6dfa-466e-870e-45e41be224cf&track=ais_hybrid&query=Crema+png"
         ],
         video: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
     },
     {
         id: 2,
-        name: "Nails Fungus",
-        description: "Crema tópica para combatir la infección y fortalecer las uñas.",
+        name: "Producto B",
+        description: "Descripcion B",
         price: 19.99,
         promoPrice: 17.99,
         images: [
@@ -35,8 +36,8 @@ const products = [
     },
     {
         id: 3,
-        name: "Neurax",
-        description: "Suplemento natural para mejorar la función cognitiva y la memoria.",
+        name: "Producto C",
+        description: "Descripcion C",
         price: 55.00,
         images: [
             "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=700&q=85",
@@ -49,8 +50,8 @@ const products = [
     },
     {
         id: 4,
-        name: "Mochila Ejecutiva Impermeable",
-        description: "Compartimento acolchado para laptop de 15.6 pulgadas y puerto USB.",
+        name: "Producto D",
+        description: "Descripcion D",
         price: 38.00,
         promoPrice: 34.00,
         images: [
@@ -64,8 +65,8 @@ const products = [
     },
     {
         id: 5,
-        name: "Altavoz Bluetooth Portátil",
-        description: "Sonido envolvente 360°, bajos profundos y resistencia a salpicaduras.",
+        name: "Producto E",
+        description: "Descripcion E",
         price: 32.00,
         images: [
             "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=700&q=85",
