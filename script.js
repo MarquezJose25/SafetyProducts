@@ -5,28 +5,31 @@
 const products = [
     {
         id: 1,
-        name: "Producto A",
-        description: "Descripcion A",
-        price: 19.99,
-        promoPrice: 17.99,
+        name: "Gleame Vasscuelow",
+        shortFunction: "Suplemento líquido para la circulación, salud cardiovascular y energía física.",
+        benefits: ["Estimula el flujo sanguíneo", "Fortalece el corazón", "Apoya el rendimiento físico", "Reduce la inflamación", "Cuida las arterias"],
+        description: "Gleame Vasscuelow es un suplemento líquido formulado con extractos naturales como pimienta de cayena, espino, remolacha, cúrcuma y vitaminas K2/D3. Este producto apoya eficazmente la circulación sanguínea, fortalece la salud cardiovascular y aumenta el rendimiento físico diario. Sus componentes botánicos mejoran la oxigenación de los tejidos y reducen la inflamación arterial de forma limpia. Al ser elaborado con productos naturales, promueve el bienestar del corazón sin químicos ni añadidos sintéticos.",
+        price: 29.99,
+        promoPrice: 24.99,
         images: [
-            "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=85",
+            "./files/GleameVasscuelow.jpg",
             "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=700&q=85",
             "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=85",
             "https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?auto=format&fit=crop&w=700&q=85",
-            "https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=700&q=85",
-            "https://www.magnific.com/es/psd-gratis/mockup-tubo-cosmetico-blanco-perfecto-cuidado-piel-o-presentacion-productos-belleza_409111441.htm#fromView=keyword&page=1&position=1&uuid=3b5f7d0f-6dfa-466e-870e-45e41be224cf&track=ais_hybrid&query=Crema+png"
+            "https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=700&q=85"
         ],
         video: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
     },
     {
         id: 2,
-        name: "Producto B",
-        description: "Descripcion B",
-        price: 19.99,
-        promoPrice: 17.99,
+        name: "Genius Drops - Lingo Leap",
+        shortFunction: "Gotas infantiles para el desarrollo neurológico, cognitivo y del lenguaje.",
+        benefits: ["Estimula el habla", "Mejora la concentración y la memoria", "Calma la hiperactividad", "Apoya el sistema nervioso"],
+        description: "Lingo Leap es una fórmula líquida que estimula el desarrollo del habla, la concentración y la memoria en niños desde los 2 años. Contiene extractos botánicos de Ginkgo Biloba, Bacopa Monnieri, Manzanilla y Gotu Kola, ideales para reducir la hiperactividad. Este suplemento es completamente libre de azúcares, colorantes y conservantes artificiales. Al estar elaborado con productos naturales, brinda un soporte suave y seguro para el sistema nervioso infantil.",
+        price: 27.99,
+        promoPrice: 24.99,
         images: [
-            "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=85",
+            "./files/GeniusDrops.jpg",
             "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=85",
             "https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?auto=format&fit=crop&w=700&q=85",
             "https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=700&q=85",
@@ -36,10 +39,13 @@ const products = [
     },
     {
         id: 3,
-        name: "Producto C",
-        description: "Descripcion C",
-        price: 55.00,
+        name: "Para Patrol - JoySpring",
+        shortFunction: "Gotas herbales para la limpieza digestiva y salud intestinal infantil.",
+        benefits: ["Alivia molestias intestinales", "Equilibra la flora digestiva", "Reduce la fatiga", "Aporta hidratación natural"],
+        description: "Para Patrol es un suplemento herbal en gotas diseñado para brindar una limpieza digestiva suave y restaurar la flora intestinal en niños. Su combinación de extractos de plantas medicinales, glicerina vegetal y sabor natural a frambuesa facilita su consumo diario. Es un producto vegano, libre de gluten, azúcar y aditivos artificiales. Gracias a que es elaborado con productos naturales, ayuda a calmar malestares estomacales cuidando la salud infantil.",
+        price: 28.99,
         images: [
+            "./files/ParaPatrol.jpg",
             "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=700&q=85",
             "https://images.unsplash.com/photo-1471943311424-646960669fbc?auto=format&fit=crop&w=700&q=85",
             "https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=700&q=85",
@@ -50,12 +56,14 @@ const products = [
     },
     {
         id: 4,
-        name: "Producto D",
-        description: "Descripcion D",
-        price: 38.00,
-        promoPrice: 34.00,
+        name: "Calmify - JoySpring",
+        shortFunction: "Suplemento líquido de magnesio y hierbas para relajación y enfoque infantil.",
+        benefits: ["Promueve la calma sin somnolencia", "Disminuye el estrés", "Mejora la atención", "Relaja la musculatura"],
+        description: "Calmify combina magnesio de alta absorción con flores de manzanilla, menta verde y pasiflora para favorecer el enfoque y la tranquilidad infantil. Está formulado especialmente para niños a partir de los 3 años que experimentan momentos de inquietud o estrés. Es un suplemento vegano, sin azúcar ni gluten, fácil de mezclar con alimentos o bebidas. Elaborado con productos naturales, apoya el sistema nervioso central de forma sutil y segura.",
+        price: 24.99,
+        promoPrice: 21.99,
         images: [
-            "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=700&q=85",
+            "./files/Calmify.jpg",
             "https://images.unsplash.com/photo-1622560480654-d96214fdc887?auto=format&fit=crop&w=700&q=85",
             "https://images.unsplash.com/photo-1581605405669-fcdf81165afa?auto=format&fit=crop&w=700&q=85",
             "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=700&q=85&sat=-35",
@@ -65,16 +73,93 @@ const products = [
     },
     {
         id: 5,
-        name: "Producto E",
-        description: "Descripcion E",
-        price: 32.00,
+        name: "Colágeno Puro",
+        shortFunction: "Suplemento alimenticio para el cuidado integral de piel, cabello, uñas y articulaciones.",
+        benefits: ["Otorga firmeza a la piel", "Fortalece uñas y cabello", "Regenera tejidos conectivos", "Mejora la movilidad"],
+        description: "Este suplemento contiene colágeno puro de origen natural, diseñado para incorporarse fácilmente en tu rutina diaria de nutrición y cuidado personal. Es una fórmula limpia, libre de gluten, sin azúcares añadidos ni lácteos, apta para personas con sensibilidades alimentarias. Aporta la estructura necesaria para mantener una piel firme, un cabello fuerte y articulaciones flexibles. Elaborado con productos naturales, promueve la regeneración celular y la salud articular integral.",
+        price: 32.99,
         images: [
+            "./files/Colageno.jpg",
             "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=700&q=85",
             "https://images.unsplash.com/photo-1608156639585-b3a032ef9689?auto=format&fit=crop&w=700&q=85",
             "https://images.unsplash.com/photo-1589003077984-894e133dabad?auto=format&fit=crop&w=700&q=85",
             "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=700&q=85&sat=-35",
             "https://images.unsplash.com/photo-1608156639585-b3a032ef9689?auto=format&fit=crop&w=700&q=85&sat=-30"
         ],
+        video: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+    },
+    {
+        id: 6,
+        name: "Joint Health",
+        shortFunction: "Cápsulas para la protección, nutrición y regeneración de las articulaciones.",
+        benefits: ["Calma el dolor y la rigidez", "Reduce la inflamación", "Repara cartílagos", "Combate el daño oxidativo"],
+        description: "Joint Health es un complejo articular formulado con glucosamina, MSM, cúrcuma y colágeno para recuperar la movilidad y flexibilidad locomotoras. Ayuda a reparar el cartílago desgastado, disminuir la inflamación tras el ejercicio y proteger los tejidos del estrés oxidativo. Sus cápsulas proporcionan nutrientes clave para mantener ligamentos y tendones en óptimas condiciones. Desarrollado con productos naturales, es la solución ideal para proteger el sistema articular diariamente.",
+        price: 36.99,
+        promoPrice: 32.99,
+        images: ["./files/JointHealth.jpg","https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=700&q=85","https://images.unsplash.com/photo-1543362906-acfc16c67564?auto=format&fit=crop&w=700&q=85","https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=700&q=85","https://images.unsplash.com/photo-1471943311424-646960669fbc?auto=format&fit=crop&w=700&q=85"],
+        video: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+    },
+    {
+        id: 7,
+        name: "NEURAZENX",
+        shortFunction: "Soporte liposomal antioxidante para la salud y protección del sistema nervioso.",
+        benefits: ["Alivia molestias nerviosas", "Reduce el estrés oxidativo", "Combate la inflamación", "Optimiza la absorción"],
+        description: "NEURAZENX es una avanzada fórmula liposomal que ayuda a mitigar sensaciones de hormigueo, ardor y fatiga en las terminaciones nerviosas. Incorpora piperina para maximizar la absorción de sus activos y ácido alfa lipoico para reducir el daño celular. Su tecnología liposomal minimiza cualquier tipo de irritación digestiva al consumirlo. Elaborado con productos naturales, es un potente antioxidante enfocado en proteger el sistema nervioso del envejecimiento.",
+        price: 39.99,
+        images: ["./files/Neurazenx.jpg","https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=700&q=85","https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=700&q=85","https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=85","https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?auto=format&fit=crop&w=700&q=85"],
+        video: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+    },
+    {
+        id: 8,
+        name: "Proteína Natural",
+        shortFunction: "Suplemento nutricional para la recuperación muscular y el mantenimiento físico.",
+        benefits: ["Repara las fibras musculares", "Favorece el aumento de masa magra", "Genera saciedad", "Aporta energía vital"],
+        description: "La proteína es un nutriente fundamental que sirve para reparar los tejidos musculares y apoyar la síntesis proteica después de hacer ejercicio. Aporta un perfil completo de aminoácidos necesarios para fortalecer la masa muscular magra y mantener el tono corporal. Además, contribuye a la saciedad, ayudando a controlar el apetito a lo largo del día. Elaborada con productos naturales, es el aliado perfecto para la nutrición física diaria.",
+        price: 34.99,
+        promoPrice: 30.99,
+        images: ["./files/Proteina.jpg","https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=700&q=85","https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=700&q=85","https://images.unsplash.com/photo-1538805060514-97d9cc17730c?auto=format&fit=crop&w=700&q=85","https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=700&q=85"],
+        video: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+    },
+    {
+        id: 9,
+        name: "Creatina Pura",
+        shortFunction: "Suplemento de fuerza, rendimiento explosivo y volumen muscular.",
+        benefits: ["Incrementa la fuerza máxima", "Retrasa la fatiga", "Mejora la potencia", "Apoya la función cerebral"],
+        description: "La creatina es un compuesto orgánico que sirve para reponer las reservas de energía ATP en los músculos durante entrenamientos intensos. Ayuda a aumentar la fuerza, mejorar la potencia explosiva y retrasar la aparición del cansancio físico en cada sesión. Adicionalmente, promueve la hidratación celular muscular y brinda valiosos beneficios a la función cognitiva. Elaborada con productos naturales, optimiza el rendimiento deportivo de forma segura y eficaz.",
+        price: 31.99,
+        images: ["./files/Creatina.jpg","https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=700&q=85","https://images.unsplash.com/photo-1538805060514-97d9cc17730c?auto=format&fit=crop&w=700&q=85","https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=700&q=85","https://images.unsplash.com/photo-1593095948071-474c5cc2989d?auto=format&fit=crop&w=700&q=85"],
+        video: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+    },
+    {
+        id: 10,
+        name: "Carbohidrato Energético",
+        shortFunction: "Suplemento de recarga energética y reposición de glucógeno.",
+        benefits: ["Brinda energía sostenida", "Evita el desgaste muscular", "Optimiza la resistencia", "Acelera la recuperación"],
+        description: "Este suplemento de carbohidratos sirve para proporcionar combustible inmediato y constante al cuerpo durante la actividad física prolongada. Ayuda a reponer rápidamente las reservas de glucógeno gastadas en los músculos, evitando el cansancio y el catabolismo. Es fundamental para mantener niveles óptimos de glucosa y maximizar el rendimiento durante entrenamientos exigentes. Elaborado con productos naturales, asegura una digestión ligera y rápida absorción energética.",
+        price: 26.99,
+        promoPrice: 23.99,
+        images: ["./files/Carbohidrato.jpg","https://images.unsplash.com/photo-1538805060514-97d9cc17730c?auto=format&fit=crop&w=700&q=85","https://images.unsplash.com/photo-1543362906-acfc16c67564?auto=format&fit=crop&w=700&q=85","https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=700&q=85","https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=700&q=85"],
+        video: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+    },
+    {
+        id: 11,
+        name: "Magnesio + Colágeno",
+        shortFunction: "Suplemento dual para el cuidado articular, relajación muscular y salud de la piel.",
+        benefits: ["Previene calambres", "Mejora la elasticidad de tejidos", "Fortalece huesos", "Promueve el descanso reparador"],
+        description: "Esta sinergia combina el mineral esencial magnesio con proteína de colágeno para brindar un cuidado integral a músculos, articulaciones y piel. El magnesio contribuye a la relajación muscular y reduce el cansancio, mientras el colágeno regenera los cartílagos y fortalece los tejidos. Es la fórmula ideal para prevenir calambres musculares y mantener la elasticidad corporal durante la actividad física. Elaborado con productos naturales, promueve el bienestar musculoesquelético y un descanso saludable.",
+        price: 35.99,
+        images: ["./files/Magnesio.jpg","https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=700&q=85","https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=700&q=85","https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=700&q=85","https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?auto=format&fit=crop&w=700&q=85"],
+        video: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+    },
+    {
+        id: 12,
+        name: "Super Liver",
+        shortFunction: "Gotas líquidas para la desintoxicación hepática y soporte diario del hígado.",
+        benefits: ["Depura toxinas del hígado", "Mejora la digestión", "Protege contra el daño oxidativo", "Promueve la vitalidad"],
+        description: "Super Liver es un suplemento líquido formulado para brindar un soporte hepático integral y promover la desintoxicación diaria. Combina extractos botánicos potentes como diente de león, cúrcuma y jengibre para optimizar la función de filtrado del hígado. Ayuda a mejorar la digestión de las grasas, proteger las células hepáticas y reducir la inflamación sistémica. Elaborado con productos naturales, es una alternativa suave y efectiva para limpiar el organismo sin químicos nocivos.",
+        price: 29.99,
+        promoPrice: 26.99,
+        images: ["./files/SuperLiver.jpg","https://images.unsplash.com/photo-1543362906-acfc16c67564?auto=format&fit=crop&w=700&q=85","https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?auto=format&fit=crop&w=700&q=85","https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=700&q=85","https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=700&q=85"],
         video: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
     }
 ];
@@ -199,7 +284,7 @@ function renderProductCard(product, scope) {
             <div class="product-card-content">
                 ${product.promoPrice ? `<span class="product-offer-badge">Promoción</span>` : ""}
                 <h3 class="product-title">${product.name}</h3>
-                <p class="product-desc">${product.description}</p>
+                <p class="product-desc">${product.shortFunction}</p>
                 <p class="product-cart-status" data-cart-status="${product.id}" aria-live="polite" hidden></p>
                 <div class="product-price">
                     ${product.promoPrice ? `<span class="product-price-previous">$${product.price.toFixed(2)}</span>` : ""}
@@ -257,6 +342,12 @@ function renderProductDetail(product) {
                     ${product.promoPrice ? `<del>$${product.price.toFixed(2)}</del> ` : ""}$${getProductPrice(product).toFixed(2)}
                 </p>
                 <p class="detail-description">${product.description}</p>
+                <div class="detail-benefits">
+                    <h3>Beneficios</h3>
+                    <ul>
+                        ${product.benefits.map(benefit => `<li><i class="fas fa-check" aria-hidden="true"></i>${benefit}</li>`).join("")}
+                    </ul>
+                </div>
                 <div class="detail-assurance"><i class="fas fa-check-circle" aria-hidden="true"></i> Entrega coordinada y atención personalizada</div>
                 <div class="detail-actions">
                     <div class="qty-selector">
